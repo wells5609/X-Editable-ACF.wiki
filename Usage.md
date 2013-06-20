@@ -7,6 +7,7 @@ Template tags are in the format `xe_{{$acf_field}}($field_name, $post_id, $optio
 1. `$field_name` refers to the ACF field 'name' (the name used in get_field(), etc.)
 2. `$post_id` is, of course, the ID of the post you're editing. Note this will usually be a post, but can also be a term or user. In that case, _unlike ACF_, only pass the ID (integer) of the term/user and set the `$object` parameter to 'term' or 'user'.
 3. `$options` is an array of options where you can specify, among others: 
+
 * `show_label (boolean)`
 * `input_type (string)` for fields which do not inherently map to a particular input (e.g. user, taxonomy)
 * `external (boolean)` for (some) fields - displays the field values as text in an external container.
