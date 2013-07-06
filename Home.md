@@ -1,5 +1,3 @@
-Welcome to the X-Editable-ACF wiki!
-
 ## Plugin Overview
 X-Editable-ACF is a plugin used to implement in-line (front-end) editing of [Advanced Custom Fields](http://advancedcustomfields.com) using [X-Editable](http://vitalets.github.io/x-editable/). 
 
