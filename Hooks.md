@@ -5,6 +5,9 @@ All hooks begin with "xe/" followed by the variable or function to be filtered (
 Where "Mustache" tags (e.g. `{{like_this}}`) are used, the text refers to an element of the field object (ACF).
 
 ## Filters
+
+### Plugin-wide Filters
+
 **xe/user_cap_to_edit**
 
   value: `'edit_posts'` vars: None
@@ -29,23 +32,41 @@ Where "Mustache" tags (e.g. `{{like_this}}`) are used, the text refers to an ele
   
   Array of field types that have multiple values. This filter is used to determine whether the function `is_single_value()` should return true or false.
 
+### Field-Specific Filters
+
+**xe/external/text/type={{type}}/format={{return_format}}**
+
+  value: `$field['value']` vars: `$field`
+
+  (string) The text displayed for a field's external value display, if field return_format is specified.
+
+**xe/external/text/type={{type}}**
+
+  value: `$field['value']` vars: `$field`
+
+  (string) The text displayed for a field's external value display, if field return_format is NOT specified.
+
 **xe/input_type/type={{type}}**
 
   value: `"text"` vars: `$field`
   
-  String representing the X-Editable input type to use for the field, where {{type}} is the ACF Type.
+  (string) The X-Editable input type to use for the field, where {{type}} is the ACF Type.
 
 **xe/html/css_class/type={{type}}**
   
   value: `array()` vars: `$field`
   
-  Array of CSS classes applied to the editable element.
+  (array) Indexed array of CSS classes applied to the editable element.
 
 **xe/element/html/text/external/type={{type}}**
   
   value: `"Edit <br>"` vars: `$field`
   
-  String - the element's text to be displayed when the values are listed in an external container.
+  (string) The element's text to be displayed when the values are listed in an external container.
+
+### Display Filters
+
+#### External Value Display
 
 **xe/external/wrapper/html/tag**
 
@@ -59,23 +80,13 @@ Where "Mustache" tags (e.g. `{{like_this}}`) are used, the text refers to an ele
 
   Array of CSS classes applied to the wrapper element for the external display of values.
 
-**xe/external/text/type={{type}}/format={{return_format}}**
-
-  value: `$field['value']` vars: `$field`
-
-  Filters the text displayed for a field's external value display if field return_format is specified.
-
-**xe/external/text/type={{type}}**
-
-  value: `$field['value']` vars: `$field`
-
-  Filters the text displayed for a field's external value display if field return_format is NOT specified.
-
 **xe/external/ul/html/css_class**
 
   value: `array('xe-ul')` vars: `$field`
 
   Array of CSS classes applied to the UL in an external value display.
+
+#### Label Display
 
 **xe/label/html/tag**
 
