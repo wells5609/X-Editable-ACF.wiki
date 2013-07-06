@@ -1,5 +1,3 @@
-# Usage
-
 ## Template Tags
 
 Template tags are in the format `xe_{{$acf_field}}($field_name, $post_id, $options, $object);` You must supply, at a minimum, the $field_name.
