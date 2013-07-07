@@ -8,7 +8,7 @@ There is one template tag that works for all fields: `xe_the_field($field_type, 
 4. `$args` is an array of options where you can specify, among others: 
 
 * `"show_label" (boolean)`: show a label before the element, using the "label" stored in ACF field object.
-* `"input_type" (string)`: for fields which do not inherently map to a particular input (e.g. user, taxonomy)
+* `"input_type" (string)`: the input type to use (e.g. select, checkbox) for fields which do not inherently map to a particular input (e.g. user, taxonomy). Note the XE field must support the input.
 * `"external" (boolean)`: for (some) fields - displays the field values as text in an external container.
 * `"values_as_ul" (boolean)`: if `"external"=>true`, lists the field values in an unordered list.
 * `"edit_button" (boolean)`: if `"external"=>true`, displays an "Edit" link to edit (rather than clicking on the values to edit).
@@ -16,6 +16,6 @@ There is one template tag that works for all fields: `xe_the_field($field_type, 
 
 ### However...
 
-All predefined XE fields (i.e. those that come in the plugin) also come with their own template tag, formatted like: `xe_{{field_type}}($field_name, $post_id, $args)`. As you can see, rather than specifying the field type as an argument, it simply becomes the function name (_lowercase_ and prefixed with 'xe_'). 
+All predefined XE fields (i.e. those that come in the plugin) also come with their own template tag, formatted like: `xe_{{field_type}}($field_name, $post_id, $args)`. As you can see, rather than specifying the field type as an argument, it simply becomes the function name (lowercased and prefixed with 'xe_'). 
 
 Since these tags use the generic `xe_the_field` function, the arguments (and functionality) are the same; they just require slightly less typing.
