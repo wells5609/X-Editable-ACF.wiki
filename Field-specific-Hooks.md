@@ -1,7 +1,6 @@
+i.e. each field gets its own.
 
-### Field-Specific Filters
-
-i.e. each field gets its own filter.
+### Filters
 
 **xe/external/text/type={{type}}/format={{return_format}}**
 
