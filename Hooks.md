@@ -4,9 +4,7 @@ All hooks (except for one) begin with "xe/".
 
 Where brackets around text are used (e.g. `{like_this}`), the text refers to an element of the (ACF) field object. Where brackets around variables are used (e.g. `{$like_this}`), the variable refers to a class property or function parameter.
 
-## Filters
-
-### Plugin-wide Filters
+## Plugin-wide Filters
 
 i.e. one value throughout the plug-in.
 
@@ -52,3 +50,58 @@ i.e. one value throughout the plug-in.
 
   vars: $class
 
+
+## Display Filters
+
+### External Value Display
+
+**xe/external/wrapper/html/tag**
+
+  value: `"div"` 
+
+  vars: `$field`
+  
+  String representing the HTML tag to be used as the wrapper for the external display of field values.
+
+
+**xe/external/wrapper/html/attributes**
+
+  value: `array('class' => array('x-editable', 'xe-values'))` 
+
+  vars: None
+
+  Array of attributes added to the wrapper element for the external display of values.
+
+
+**xe/external/ul/html/css_class**
+
+  value: `array('xe-ul')` 
+
+  vars: `$field`
+
+  Array of CSS classes applied to the UL in an external value display.
+
+
+### Label Display
+
+**xe/label/html/tag**
+
+  value: `"span"` 
+
+  vars: `$field`
+
+  String representing the HTML tag to be used for the field label.
+
+
+**xe/label/html/css_class**
+
+  value: `array('xe-label')` 
+
+  vars: `$field`
+
+
+**xe/label/html/text**
+
+  value: `$field['label']` 
+
+  vars: `$field`
